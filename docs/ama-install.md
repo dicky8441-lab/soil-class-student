@@ -6,13 +6,12 @@ AMA 洋流版裝好後，PowerPoint 功能區會多一個「AMA」分頁，內�
 
 適用 Mac 桌面版 PowerPoint（Microsoft 365 或 Office 2021 以後）。網頁版 PowerPoint、iPad 版與 Windows 版不能用這個安裝包。
 
-下載的 ZIP 解壓縮後，資料夾內應有以下檔案：
+從 [download/AMA-ocean-Mac.zip](https://github.com/dicky8441-lab/soil-class-student/raw/main/download/AMA-ocean-Mac.zip) 下載安裝包，解壓縮後的「AMA-洋流-Mac」資料夾內應有以下檔案：
 
 | 檔案 | 用途 |
 | --- | --- |
 | 安裝洋流版.command | 自動安裝程式，雙擊執行 |
 | AMA.ppam | 增益集本體，裝好後出現「AMA」分頁 |
-| AMA-洋流.potx | 洋流配色的簡報範本 |
 | AMAVision.js、AMAVision.scpt | 「題組拆頁」處理整張截圖時用的文字辨識程式 |
 | SHA256.txt | 安裝程式用來核對檔案是否完整 |
 | 先讀我.txt | 簡短安裝提示 |
@@ -55,10 +54,6 @@ AMA 洋流版裝好後，PowerPoint 功能區會多一個「AMA」分頁，內�
 **確認安裝成功**：功能區出現「AMA」分頁，「互動題型」群組的第一個按鈕是「洋流配色」。如果看到的是「洋流預設」，代表載入的還是舊版：完全結束 PowerPoint 再開一次，或回到增益集清單確認勾選的是新放進去的 AMA.ppam。
 
 ## 開始使用
-
-### 用洋流範本開新簡報
-
-在 Finder 雙擊「AMA-洋流.potx」，PowerPoint 會以範本開一份新的未命名簡報，直接編輯後另存成 .pptx 即可。不要在 PowerPoint 裡用「檔案 → 開啟」開範本，那樣可能改到範本本身。
 
 ### 洋流配色：把目前這一頁轉成洋流風格
 

@@ -4,3 +4,11 @@
 學生掃老師畫面上的 QR Code 進入，資料存在老師自己的 Supabase 專案；這個網頁只有程式，沒有學生資料。
 
 Mac 版新增：入班先選班級再選座號姓名（或自己輸入）、老師公布後顯示個人批改結果。
+
+## AMA 洋流版 PowerPoint 增益集（Mac）
+
+搭配 SOIL Class 使用的 PowerPoint 增益集，提供「洋流配色」「題組拆頁」等互動題型工具。
+
+- 下載：[AMA-ocean-Mac.zip](https://github.com/dicky8441-lab/soil-class-student/raw/main/download/AMA-ocean-Mac.zip)
+- 安裝說明：[docs/ama-install.md](docs/ama-install.md)
+- 修改紀錄：[docs/ama-changelog.md](docs/ama-changelog.md)
