@@ -6,7 +6,7 @@ AMA裝好後，PowerPoint 功能區會多一個「AMA」分頁，內含「暖橘
 
 適用 Mac 桌面版 PowerPoint（Microsoft 365 或 Office 2021 以後）。網頁版 PowerPoint、iPad 版與 Windows 版不能用這個安裝包。
 
-從 [download/AMA-ocean-Mac.zip](https://github.com/dicky8441-lab/soil-class-student/raw/main/download/AMA-ocean-Mac.zip) 下載安裝包，解壓縮後的「AMA-Mac」資料夾內應有以下檔案：
+從 [download/AMA-ocean-Mac.zip](https://raw.githubusercontent.com/dicky8441-lab/soil-class-student/2c9f6071994bcb79a5abbae6a8d46f064b912694/download/AMA-ocean-Mac.zip) 下載安裝包，解壓縮後的「AMA-Mac」資料夾內應有以下檔案：
 
 | 檔案 | 用途 |
 | --- | --- |

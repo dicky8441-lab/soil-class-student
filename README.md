@@ -9,6 +9,6 @@ Mac 版新增：入班先選班級再選座號姓名（或自己輸入）、老�
 
 搭配 SOIL Class 使用的 PowerPoint 增益集，提供「暖橘」「量表版面」「題組拆頁」等互動題型工具。
 
-- 下載：[AMA-ocean-Mac.zip](https://github.com/dicky8441-lab/soil-class-student/raw/main/download/AMA-ocean-Mac.zip)
+- 下載：[AMA-ocean-Mac.zip](https://raw.githubusercontent.com/dicky8441-lab/soil-class-student/2c9f6071994bcb79a5abbae6a8d46f064b912694/download/AMA-ocean-Mac.zip)
 - 安裝說明：[docs/ama-install.md](docs/ama-install.md)
 - 修改紀錄：[docs/ama-changelog.md](docs/ama-changelog.md)
